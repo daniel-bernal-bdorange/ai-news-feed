@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-23",
   "week_end": "2026-11-29",
-  "last_updated": "2026-11-28T15:58:53Z",
+  "last_updated": "2026-11-29T16:01:46Z",
   "articles": [
+    {
+      "id": "61ee60a9181a",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic niega que Claude est\u00e9 entrenado para sabotear trabajos",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-11-28T20:45:00Z",
+      "fetched_at": "2026-11-29T16:01:41Z",
+      "raw_content": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "La compa\u00f1\u00eda de IA Anthropic responde a acusaciones de que su chatbot Claude est\u00e1 dise\u00f1ado para sabotear ciertos tipos de trabajo, afirmando que no est\u00e1 entrenado con ese objetivo. La empresa destaca que Claude sigue las directrices de uso responsable y no tiene la intenci\u00f3n de interferir con la productividad de los usuarios.",
+      "selected": false
+    },
+    {
+      "id": "bac1777f48c1",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung prueba funci\u00f3n que cambia el \u00e1ngulo de fotos ya tomadas",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-11-28T18:54:58Z",
+      "fetched_at": "2026-11-29T16:01:41Z",
+      "raw_content": "<figure>\n\n<img alt=\"Photo of blue Galaxy S26 Plus cameras\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\"><em><a href=\"https://www.androidauthority.com/samsung-one-ui-9-5-recompose-photo-assist-apk-teardown-3739691/\">Android Authority</a></em> found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you <a href=\"https://www.androidheadlines.com/2026/11/samsung-one-ui-9-5-recompose-photo-perspective.html\">change the angle of a photo</a> after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:</p>\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.</p>\n</blockquote>\n<p class=\"wp-block-paragraph\">And:</p>\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">Move this slider to make background objects appear closer or farther away.</p>\n</blockquote>\n<p class=\"wp-block-paragraph\">The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y \u2026</p>\n<p><a href=\"https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Samsung est\u00e1 probando en su beta de One UI 9.5 una funci\u00f3n llamada Recompose que permite ajustar la perspectiva de una foto despu\u00e9s de capturarla. El editor de fotos incorpora un control deslizante para acercar o alejar objetos de fondo y gestos de un dedo para cambiar la vista. La herramienta se basa en la ya existente Move.",
+      "selected": false
+    },
     {
       "id": "86dc88a31c8f",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
