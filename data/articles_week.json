@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-11-30T19:59:24Z",
+  "last_updated": "2026-12-02T04:04:20Z",
   "articles": [
+    {
+      "id": "168bf55a7614",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "title": "Google permite excluir datos de IA sin perder historial de b\u00fasqueda",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-01T22:15:33Z",
+      "fetched_at": "2026-12-02T04:04:16Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Google is <a href=\"https://blog.google/products-and-platforms/products/search/search-services-history-controls/\">rolling out a new setting</a> that lets you block its AI models from training on your activity without turning off your search history, as reported <a href=\"https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\">earlier by <em>TechCrunch</em></a>. It's a reversal of <a href=\"https://www.theverge.com/tech/947836/google-search-privacy-settings-images-audio\">a policy change</a> from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.</p>\n<p class=\"wp-block-paragraph\">Here's how Google explained the change:</p>\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future \u2026</p></blockquote>\n<p><a href=\"https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "Google lanza una nueva configuraci\u00f3n que permite a los usuarios bloquear el entrenamiento de sus datos por IA sin desactivar el historial de b\u00fasqueda. La medida revierte una pol\u00edtica anterior que exig\u00eda apagar el historial de servicios de b\u00fasqueda para excluirse del entrenamiento. La opci\u00f3n ofrece mayor granularidad y control sobre la informaci\u00f3n personal.",
+      "selected": false
+    },
+    {
+      "id": "4d49d1a18833",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "title": "Neuralink de Musk ampl\u00eda su liderazgo en la carrera de implantes cerebrales",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-01T20:42:45Z",
+      "fetched_at": "2026-12-02T04:04:16Z",
+      "raw_content": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Neuralink, la empresa de Elon Musk, obtuvo la aprobaci\u00f3n de la FDA para iniciar el primer ensayo cl\u00ednico decisivo de un interfaz cerebro-computadora implantable en EE. UU., un paso crucial hacia su comercializaci\u00f3n.",
+      "selected": false
+    },
     {
       "id": "a16376fdc2da",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
