@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-12-02T04:04:20Z",
+  "last_updated": "2026-12-03T08:45:07Z",
   "articles": [
+    {
+      "id": "0e69dad58498",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "title": "Fallece Sir Michael Caine, legendario actor brit\u00e1nico de 93 a\u00f1os",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-02T21:59:12Z",
+      "fetched_at": "2026-12-03T08:45:00Z",
+      "raw_content": "<p>Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has <a href=\"https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html\">died at 93</a>. No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique and Natasha Haleema; and several grandchildren.</p>\n<p>\u201cIt is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family\u2014his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,\u201d the family <a href=\"https://deadline.com/2026/12/michael-caine-dead-2-1237237066/\">said in a statement</a>.</p>\n<p>Born Maurice Micklewhite Jr. in 1933, Caine started his career on the stage in Suffolk under the stage name Michael Scott, moving to London in 1954 to pursue film roles. When he learned another actor was named Michael Scott, his agent advised him to change his name. <em>The Caine Mutiny Court-Martial</em>\u00a0happened to be playing at a local cinema, so he chose to go by Michael Caine.</p><p><a href=\"https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/#comments\">Comments</a></p>",
+      "relevance_score": 1.0,
+      "geo_boost": false,
+      "summary": "El legendario actor brit\u00e1nico Sir Michael Caine falleci\u00f3 a los 93 a\u00f1os. No se ha revelado la causa, aunque su salud hab\u00eda sido precaria recientemente. Sobrevive con su esposa Shakira Baksh, sus hijas Dominique y Natasha Haleema y varios nietos. Su legado incluye m\u00e1s de 100 pel\u00edculas y dos premios Oscar.",
+      "selected": false
+    },
+    {
+      "id": "92c8a776335a",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": "Sanders declara la IA una 'emergencia nacional' y pide al Congreso prevenir una cat\u00e1strofe",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-02T20:46:53Z",
+      "fetched_at": "2026-12-03T08:45:00Z",
+      "raw_content": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El senador Bernie Sanders ha declarado que la inteligencia artificial constituye una emergencia nacional y exige al Congreso tomar medidas para evitar una cat\u00e1strofe humana. Su advertencia llega cuando la IA domina la agenda de Washington, con el CEO de Nvidia, Jensen Huang, testificando ante legisladores.",
+      "selected": false
+    },
     {
       "id": "168bf55a7614",
       "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
