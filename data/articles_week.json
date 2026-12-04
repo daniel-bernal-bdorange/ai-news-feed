@@ -1,7 +1,7 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-12-04T15:42:32Z",
+  "last_updated": "2026-12-04T16:29:58Z",
   "articles": [
     {
       "id": "d28ce759b90e",
@@ -10,7 +10,7 @@
       "source_name": "Wired - AI & Tech",
       "category": "tech",
       "published_at": "2026-12-04T11:00:00Z",
-      "fetched_at": "2026-12-04T15:42:26Z",
+      "fetched_at": "2026-12-04T16:29:39Z",
       "raw_content": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don\u2019t have much holiday cheer left.",
       "relevance_score": 2.0,
       "geo_boost": false,
@@ -24,7 +24,7 @@
       "source_name": "TechCrunch - AI",
       "category": "tech",
       "published_at": "2026-12-04T00:35:52Z",
-      "fetched_at": "2026-12-04T15:42:26Z",
+      "fetched_at": "2026-12-04T16:29:39Z",
       "raw_content": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
       "relevance_score": 3.0,
       "geo_boost": false,
