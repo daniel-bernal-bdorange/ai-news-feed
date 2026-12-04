@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-12-03T08:45:07Z",
+  "last_updated": "2026-12-04T15:42:32Z",
   "articles": [
+    {
+      "id": "d28ce759b90e",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "title": "Los juguetes de IA para ni\u00f1os est\u00e1n al borde de la extinci\u00f3n esta Navidad",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-04T11:00:00Z",
+      "fetched_at": "2026-12-04T15:42:26Z",
+      "raw_content": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don\u2019t have much holiday cheer left.",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "Los fabricantes de juguetes con IA, que han sido retirados de Amazon y se prev\u00e9 que se proh\u00edban en Nueva York y California, est\u00e1n cambiando su enfoque hacia el mercado de adultos mayores, lo que indica una ca\u00edda en la demanda de juguetes infantiles con IA.",
+      "selected": false
+    },
+    {
+      "id": "458d16cbba8b",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "Huang pierde credibilidad tras interrogatorio en el Senado",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-04T00:35:52Z",
+      "fetched_at": "2026-12-04T15:42:26Z",
+      "raw_content": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Senadores de ambos partidos cuestionaron al CEO de Nvidia, Jensen Huang, sobre supuesta contrabando de chips a China, sus v\u00ednculos con Trump y una relaci\u00f3n personal con una exejecutiva de Megaspeed. La audiencia destac\u00f3 preocupaciones de cumplimiento y gobernanza, pudiendo afectar la reputaci\u00f3n y confianza de inversores.",
+      "selected": false
+    },
     {
       "id": "0e69dad58498",
       "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
