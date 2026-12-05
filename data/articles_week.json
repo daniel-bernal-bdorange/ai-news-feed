@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-12-04T16:29:58Z",
+  "last_updated": "2026-12-05T16:08:52Z",
   "articles": [
+    {
+      "id": "39c310c23ba3",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "Nvidia culpa a sus directivos en nueva presentaci\u00f3n ante la SEC mientras contin\u00faa la",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-05T01:29:08Z",
+      "fetched_at": "2026-12-05T16:08:44Z",
+      "raw_content": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Nvidia explic\u00f3 que el retraso en su informe trimestral se debe a problemas de 'tono en la direcci\u00f3n', se\u00f1alando que la cultura corporativa ha afectado la comunicaci\u00f3n y la toma de decisiones. La empresa destaca que la investigaci\u00f3n de Huang sigue en curso.",
+      "selected": false
+    },
+    {
+      "id": "3e76b76587b9",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "California obliga a las empresas a ofrecer agentes humanos a partir de 2027",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-04T22:52:03Z",
+      "fetched_at": "2026-12-05T16:08:44Z",
+      "raw_content": "<p>Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, <em>human</em> customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.</p>\n<p><a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278?__cf_chl_tk=_0Y5zdejAYce.80lbMD7S7DKud1EQ9wNiQ5sd15vWeY-1796360050-1.0.1.1-ndAXU.9l655fZzc199b9h2JdAX.VKzX.PX3n7RXGfbE\">The new law</a>, which only applies to large companies\u2014defined as those that take in at least $500 million in annual revenue\u2014allows residents of the Golden State to bypass AI-only chatbots.</p>\n<p>Additionally, the law says businesses operating in California may not \u201crepresent that a customer service chatbot is a human,\u201d and chatbots must provide \u201ca clear and conspicuous disclosure that the customer service chatbot is artificially generated.\u201d</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/#comments\">Comments</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "A partir del 1 de enero de 2027, los consumidores californianos podr\u00e1n solicitar un agente humano en atenci\u00f3n al cliente. La ley, que afecta a compa\u00f1\u00edas con ingresos anuales superiores a 500 millones de d\u00f3lares, exige respuesta en 15 minutos o programaci\u00f3n en un d\u00eda h\u00e1bil, y proh\u00edbe que los chatbots se presenten como humanos.",
+      "selected": false
+    },
     {
       "id": "d28ce759b90e",
       "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
