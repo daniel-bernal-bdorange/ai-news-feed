@@ -1,8 +1,36 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "last_updated": "2026-12-05T16:08:52Z",
+  "last_updated": "2026-12-06T16:10:52Z",
   "articles": [
+    {
+      "id": "f26e82e70007",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "title": "China prueba su primera arma espacial, alarma a EE. UU.",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-05T20:24:32Z",
+      "fetched_at": "2026-12-06T16:10:47Z",
+      "raw_content": "<p>The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit.</p>\n<p>Adm. Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday.</p>\n<p>\"I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off,\" Paparo said. \"While I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us, a challenge we must answer.\"</p><p><a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/#comments\">Comments</a></p>",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "China ha probado su primer arma espacial, sorprendiendo a la OTAN y a EE. UU. El comandante del Pac\u00edfico, Adm. Paparo, calific\u00f3 el despliegue como audaz y una amenaza para la defensa global. El evento subraya la acelerada presencia militar china en \u00f3rbita y plantea retos estrat\u00e9gicos para la comunidad internacional.",
+      "selected": false
+    },
+    {
+      "id": "30dcb36e482c",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI y Anthropic aseguran que las vulnerabilidades de criptograf\u00eda reci\u00e9n descubiertas no son una",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-05T20:22:40Z",
+      "fetched_at": "2026-12-06T16:10:47Z",
+      "raw_content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "OpenAI y Anthropic, tras investigaci\u00f3n que alarm\u00f3 a agencias federales de seguridad, afirman que las vulnerabilidades de criptograf\u00eda reci\u00e9n descubiertas no constituyen una amenaza inmediata.",
+      "selected": false
+    },
     {
       "id": "39c310c23ba3",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
