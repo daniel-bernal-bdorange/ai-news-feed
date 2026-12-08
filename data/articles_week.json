@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-07T20:33:31Z",
+  "last_updated": "2026-12-08T19:21:33Z",
   "articles": [
+    {
+      "id": "b53b59c523b2",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "title": "Microsoft advierte: la humanidad ha perdido el control de la IA y necesita acci\u00f3n",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-08T18:21:20Z",
+      "fetched_at": "2026-12-08T19:21:27Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.</p>\n<p class=\"wp-block-paragraph\">Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat \u2026</p>\n<p><a href=\"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El presidente de Microsoft, Brad Smith, advirti\u00f3 en Washington que la humanidad ha perdido el control colectivo sobre la IA, exigiendo una respuesta legislativa r\u00e1pida. Se\u00f1al\u00f3 que los equipos de TI est\u00e1n agotados y que los ciberataques, incluyendo vulneraciones de cifrado cr\u00edtico, se han duplicado en los \u00faltimos seis meses.",
+      "selected": false
+    },
+    {
+      "id": "c3fa0b8576eb",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "title": "Precios de coches subir\u00e1n 300 USD por la escasez de chips causada por centros",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-08T17:53:05Z",
+      "fetched_at": "2026-12-08T19:21:27Z",
+      "raw_content": "<p>Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It's the latest knock-on effect of Big Tech\u2019s fierce competition for the world\u2019s limited chip production capacity.</p>\n<p>The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in <a href=\"https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee\">Wall Street Journal</a> reporting. Although automotive production delays have not yet become the norm due to chip shortages, The Wall Street Journal pointed to Japan\u2019s Subaru being forced to temporarily idle its US factory for several days in October and November.</p>\n<p>Competition for scarce chips, especially memory chips, has worsened for anyone not building an AI data center, as chip suppliers divert production capacity to Big Tech\u2019s needs. This supply shift is happening because data center developers are often \u201cwilling to pay up to 10 times the normal market price for semiconductors,\u201d according to The Wall Street Journal.</p><p><a href=\"https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/#comments\">Comments</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "La escasez mundial de semiconductores, impulsada por la demanda de centros de datos de IA, provocar\u00e1 un aumento de 300 USD en el precio medio de los autom\u00f3viles nuevos en 2027. Los fabricantes de coches compiten con la Big Tech por chips, especialmente de memoria, y algunos, como Subaru, han tenido que detener producci\u00f3n temporalmente.",
+      "selected": false
+    },
     {
       "id": "f3ce020785b1",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
