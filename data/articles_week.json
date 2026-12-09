@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-08T19:21:33Z",
+  "last_updated": "2026-12-09T22:08:31Z",
   "articles": [
+    {
+      "id": "d9f63f834e68",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "title": "EE. UU.: pediatras proponen dosis extra de sarampi\u00f3n a beb\u00e9s",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-09T21:49:28Z",
+      "fetched_at": "2026-12-09T22:08:24Z",
+      "raw_content": "<p>With measles rampaging across the undervaccinated US, the country's leading pediatrics organization has updated its guidance for protecting infants: More babies should get an early, extra measles vaccine dose, <a href=\"https://www.aap.org/en/news-room/news-releases/aap/2026/aap-recommends-earlier-measles-vaccination-for-some-infants-amid-widespread-u.s.-transmission\">the American Academy of Pediatrics announced Wednesday</a>.</p>\n<p>Until now, the standard recommendation has been to give children two doses of measles, mumps, and rubella (MMR) vaccine, the first at around age 1 year (12\u201315 months) and the second at age 4\u20136 years. But there has also been <a href=\"https://www.cdc.gov/measles/vaccines/index.html\">an additional recommendation</a>\u2014little needed in previous years\u2014that if an infant 6\u201311 months old lives in a measles outbreak area or plans to travel internationally, they should get an early MMR dose.</p>\n<p>As Ars Technica reported in our <a href=\"https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/\">measles vaccine guide</a>, this dose is called \"dose zero.\" It provides moderate protection for a short time window for infants at risk of exposure. But it does not provide lasting protection because babies have immature immune systems and may still have maternal antibodies against measles virus\u2014passed to them in the womb\u2014that can hinder their own immune responses. As such, any baby who gets a dose zero will still need the two standard doses starting when they're 1 year old.</p><p><a href=\"https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/#comments\">Comments</a></p>",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "La Academia Americana de Pediatr\u00eda actualiz\u00f3 su gu\u00eda: los beb\u00e9s de 6\u201111 meses en zonas de brote o que viajan deben recibir una dosis temprana de MMR (\"dosis cero\") para protecci\u00f3n provisional, aunque siguen necesitando las dos dosis habituales a los 12\u201115 meses y a los 4\u20116 a\u00f1os.",
+      "selected": false
+    },
+    {
+      "id": "f077a696d164",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "title": "Nvidia reduce el salario del CEO Jensen Huang a 1 d\u00f3lar",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-09T21:48:56Z",
+      "fetched_at": "2026-12-09T22:08:24Z",
+      "raw_content": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "Nvidia anunci\u00f3 que el salario del director ejecutivo Jensen Huang se reducir\u00e1 a 1 d\u00f3lar hasta fin de a\u00f1o fiscal, seg\u00fan un aviso 8\u2011K presentado tras el cierre de la sesi\u00f3n. La medida, parte de una revisi\u00f3n de la compensaci\u00f3n ejecutiva, no afecta la remuneraci\u00f3n total ni los incentivos a largo plazo.",
+      "selected": false
+    },
     {
       "id": "b53b59c523b2",
       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
