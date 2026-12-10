@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-09T22:08:31Z",
+  "last_updated": "2026-12-10T23:46:56Z",
   "articles": [
+    {
+      "id": "9d5126d864ba",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "title": "Apple actualiza HomeView: permite conversar con ChatGPT, Gemini y Claude",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-10T21:59:56Z",
+      "fetched_at": "2026-12-10T23:46:51Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to <a href=\"https://support.apple.com/en-us/127196\">HomeView Software Version 27.3</a>, which launched today as the first major software update for the <a href=\"https://www.theverge.com/tech/1031726/apple-homeview-review-smart-display-homekit\">recently-released smart display</a>, <a href=\"https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/\">as reported by <em>9to5Mac</em></a>.</p>\n<p class=\"wp-block-paragraph\">As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a \u2026</p>\n<p><a href=\"https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Apple lanza la versi\u00f3n 27.3 de HomeView, habilitando la interacci\u00f3n con asistentes de IA de terceros como ChatGPT, Gemini y Claude. La actualizaci\u00f3n, la primera mayor para el nuevo Smart Display, permite que las apps de conversaci\u00f3n se muestren autom\u00e1ticamente cuando el iPhone est\u00e9 conectado y actualizado a iOS 27.3. Tambi\u00e9n a\u00f1ade un icono dedicado de Siri.",
+      "selected": false
+    },
+    {
+      "id": "ec21f661277f",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "title": "El esc\u00e1ndalo de Nvidia est\u00e1 transformando su modelo de negocio",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-10T20:31:32Z",
+      "fetched_at": "2026-12-10T23:46:51Z",
+      "raw_content": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El presidente de Nvidia, Jensen Huang, inform\u00f3 a legisladores estadounidenses que la compa\u00f1\u00eda dejar\u00e1 de vender sistemas de IA avanzados a ciertos clientes, lo que le permitir\u00e1 supervisar sus operaciones con mayor detalle.",
+      "selected": false
+    },
     {
       "id": "d9f63f834e68",
       "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
