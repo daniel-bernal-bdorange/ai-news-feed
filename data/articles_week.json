@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-12T00:55:06Z",
+  "last_updated": "2026-12-12T22:57:07Z",
   "articles": [
+    {
+      "id": "145f5dd3b2f3",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI publica cifras de agua y energ\u00eda que ignoran el impacto real de sus",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-12T17:24:57Z",
+      "fetched_at": "2026-12-12T22:56:43Z",
+      "raw_content": "<figure>\n\n<img alt=\"Photo collage of a data center.\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.</p>\n<p class=\"wp-block-paragraph\">In a new <a href=\"https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf\">technical report</a> and <a href=\"https://openai.com/index/how-much-water-and-electricity-does-ai-use/\">blog post</a> published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.</p>\n<p class=\"wp-block-paragraph\">But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows.</p>\n<figure class=\"wp-block-pullquote\"><blockquote><p>\"It measures queries, not communities.\"</p></blockquote></figure>\n<p class=\"wp-block-paragraph\">Gi \u2026</p>\n<p><a href=\"https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "OpenAI ha divulgado que una consulta a ChatGPT consume 0,33 Wh de energ\u00eda y 0,002 ml de agua, comparables a 15 segundos de TV y una semilla de s\u00e9samo. Sin embargo, el informe mide consultas individuales, no el consumo masivo de sus centros de datos ni el efecto sobre las comunidades locales.",
+      "selected": false
+    },
+    {
+      "id": "b5b044b81491",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "title": "Umbra confirma ataques a\u00e9reos en Ucrania: la vigilancia satelital europea al servicio de la",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-12T12:11:14Z",
+      "fetched_at": "2026-12-12T22:56:43Z",
+      "raw_content": "<p><span class=\"dropcap\">D</span><span class=\"bolded\">uring the third </span>year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set them loose to perform a sneak attack on its invader\u2019s airfields.</p>\n<p>To independently verify how successful that attack was, The New York Times <a href=\"https://www.nytimes.com/interactive/2025/06/02/world/europe/ukraine-russia-drone-attacks.html\">turned</a>, in part, to a satellite company called Umbra. Umbra operates radar satellites, with sensors that can cut through clouds and see through darkness, revealing information about what\u2019s going on below at any hour, regardless of whether it\u2019s a clear day or a cloud-filled one. The spacecraft beam radio waves to the ground (and to the tops of buildings and the burnt skeletons of jets); those waves bounce off and return to the spacecraft. By how the waves have changed, software can generate a picture of the landscape. In the case of The Times\u2019 reporting, Umbra\u2019s satellites, looking at a Russian air base, saw that seven strategic bombers had turned to splats of ash.</p>\n<p>That sort of all-seeing view has been in demand at US agencies: The Air Force, NASA, the National Reconnaissance Office, and the National Geospatial-Intelligence Agency have given the company, which has offices in California and Virginia, millions of dollars\u2019 worth of contracts.</p><p><a href=\"https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/#comments\">Comments</a></p>",
+      "relevance_score": 5.0,
+      "geo_boost": true,
+      "summary": "La compa\u00f1\u00eda estadounidense Umbra, con sat\u00e9lites de radar, ha confirmado la destrucci\u00f3n de bombarderos rusos en Ucrania, seg\u00fan el nuevo York Times. Su tecnolog\u00eda, que atraviesa nubes y oscuridad, es clave para la seguridad europea. Espa\u00f1a y otras naciones europeas podr\u00edan beneficiarse de contratos similares.",
+      "selected": false
+    },
     {
       "id": "a2eb26cd40fb",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
