@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-12T00:14:06Z",
+  "last_updated": "2026-12-12T00:55:06Z",
   "articles": [
     {
       "id": "a2eb26cd40fb",
@@ -10,9 +10,9 @@
       "source_name": "TechCrunch - AI",
       "category": "tech",
       "published_at": "2026-12-11T20:57:05Z",
-      "fetched_at": "2026-12-12T00:14:01Z",
+      "fetched_at": "2026-12-12T00:54:48Z",
       "raw_content": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "relevance_score": 2.0,
+      "relevance_score": 3.0,
       "geo_boost": false,
       "summary": "SpaceX ha decidido construir un muro de 64 pies alrededor de su centro de datos Colossus para abordar las demandas por ruido que han afectado a la zona. La medida pretende reducir el impacto ac\u00fastico y mitigar las quejas de los residentes y autoridades locales. Se espera que la construcci\u00f3n concluya en los pr\u00f3ximos meses.",
       "selected": false
@@ -82,7 +82,7 @@
       "published_at": "2026-12-08T18:21:20Z",
       "fetched_at": "2026-12-08T19:21:27Z",
       "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.</p>\n<p class=\"wp-block-paragraph\">Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat \u2026</p>\n<p><a href=\"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\">Read the full story at The Verge.</a></p>",
-      "relevance_score": 3.0,
+      "relevance_score": 4.0,
       "geo_boost": false,
       "summary": "El presidente de Microsoft, Brad Smith, advirti\u00f3 en Washington que la humanidad ha perdido el control colectivo sobre la IA, exigiendo una respuesta legislativa r\u00e1pida. Se\u00f1al\u00f3 que los equipos de TI est\u00e1n agotados y que los ciberataques, incluyendo vulneraciones de cifrado cr\u00edtico, se han duplicado en los \u00faltimos seis meses.",
       "selected": false
