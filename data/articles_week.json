@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-15T03:16:32Z",
+  "last_updated": "2026-12-16T02:50:08Z",
   "articles": [
+    {
+      "id": "210921403214",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Allstate admite que la gran ca\u00edda tecnol\u00f3gica fue por ciberataques con IA",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-15T23:48:41Z",
+      "fetched_at": "2026-12-16T02:50:02Z",
+      "raw_content": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Allstate confirma que la gran interrupci\u00f3n tecnol\u00f3gica se debi\u00f3 a ciberataques impulsados por IA. La compa\u00f1\u00eda sigue investigando el alcance y el impacto del incidente, pero asegura que no se prev\u00e9 repercusi\u00f3n financiera material.",
+      "selected": false
+    },
+    {
+      "id": "cb54ba7291cb",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "title": "Gemini libera uso de ordenador gratuito en Mac",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-15T21:45:14Z",
+      "fetched_at": "2026-12-16T02:50:02Z",
+      "raw_content": "<figure>\n\n<img alt=\"An image of Gemini on macOS\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is <a href=\"https://gemini.google/release-notes/\">available for free</a> in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\"</p>\n<img alt=\"A screenshot of an example computer use task running in the Gemini macOS app\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&amp;strip=all&amp;crop=14.998751831055,0,85.001248168945,100\" title=\"A screenshot of an example computer use task running in the Gemini macOS app\" />\n<p class=\"wp-block-paragraph\">The feature initially launched <a href=\"https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use\">last month</a> for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Google ahora ofrece la funci\u00f3n de uso de ordenador de Gemini de forma gratuita en macOS, permitiendo tareas en segundo plano como extraer especificaciones de PDF, editar fotos por lotes, comprobar precios, etc., antes limitada a suscripciones pagas. Disponible para cuentas personales mayores de 18 a\u00f1os en EE. UU., India, Jap\u00f3n y Corea.",
+      "selected": false
+    },
     {
       "id": "e818a8ac823d",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
