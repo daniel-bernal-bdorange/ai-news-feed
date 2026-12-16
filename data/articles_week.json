@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-16T02:50:08Z",
+  "last_updated": "2026-12-16T17:48:59Z",
   "articles": [
+    {
+      "id": "7d6eb1fe070a",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "title": "OpenAI apuesta por simplificar los agentes de IA",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-16T16:33:19Z",
+      "fetched_at": "2026-12-16T17:48:52Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.</p>\n<p class=\"wp-block-paragraph\">In an interview with <em>The Verge</em>, Sottiaux says OpenAI  \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "OpenAI planea que el pr\u00f3ximo a\u00f1o se centre en hacer que los agentes de IA sean m\u00e1s sencillos de usar, con el objetivo de ampliar su base de clientes en 2027. La simplificaci\u00f3n busca facilitar la adopci\u00f3n pr\u00e1ctica de la IA, a la vez que se gestionan las crecientes preocupaciones p\u00fablicas.",
+      "selected": false
+    },
+    {
+      "id": "1b15cdfebb47",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "title": "Ramp casi duplica su valoraci\u00f3n en 6 meses tras recaudaci\u00f3n de 3 miles de",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-16T15:54:58Z",
+      "fetched_at": "2026-12-16T17:48:52Z",
+      "raw_content": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Ramp ha recaudado 3 miles de millones, elevando su valoraci\u00f3n a 78 mil millones de d\u00f3lares, su tercera ronda de financiaci\u00f3n en el a\u00f1o. La empresa planea ampliar su plataforma de operaciones financieras y su creciente cartera de herramientas de IA, reforzando su posici\u00f3n en el mercado fintech.",
+      "selected": false
+    },
     {
       "id": "210921403214",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
