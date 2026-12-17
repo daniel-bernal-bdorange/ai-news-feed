@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-16T17:48:59Z",
+  "last_updated": "2026-12-17T13:59:58Z",
   "articles": [
+    {
+      "id": "40dbfac25aab",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "title": "Los bancos advierten: la responsabilidad de los agentes IA recae en el cliente",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-17T13:30:00Z",
+      "fetched_at": "2026-12-17T13:59:51Z",
+      "raw_content": "<figure>\n\n<img alt=\"Robot with shopping cart and background graphic of dollar signs.\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all <a href=\"https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/\">warned</a> their customers: If you give an AI agent access to your account, don't come crying to us.</p>\n<p class=\"wp-block-paragraph\">As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates  \u2026</p>\n<p><a href=\"https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Los bancos estadounidenses, como Citibank, Bank of America y JPMorgan Chase, advierten a sus clientes que la responsabilidad por las transacciones realizadas por agentes de IA recae en el usuario. PNC Bank actualiza sus t\u00e9rminos para reflejar que el cliente es responsable de las acciones de cualquier agente autorizado. Las instituciones a\u00f1aden cl\u00e1usulas espec\u00edficas en sus p\u00f3lizas.",
+      "selected": false
+    },
+    {
+      "id": "3160046465e6",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "title": "Creadores nigerianos generan rumores falsos de celebridades con IA para obtener clics",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-17T11:45:00Z",
+      "fetched_at": "2026-12-17T13:59:51Z",
+      "raw_content": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it\u2014the other says it\u2019s not his problem that people don\u2019t fact-check.",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "Dos creadores nigerianos est\u00e1n monetizando noticias falsas sobre celebridades mediante contenido generado por IA. Uno admite sentirse mal por ello, mientras el otro niega responsabilidad, alegando que los usuarios no verifican la informaci\u00f3n. La pr\u00e1ctica alimenta la desinformaci\u00f3n y la b\u00fasqueda de tr\u00e1fico viral.",
+      "selected": false
+    },
     {
       "id": "7d6eb1fe070a",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
