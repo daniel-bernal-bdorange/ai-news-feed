@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-18T13:40:44Z",
+  "last_updated": "2026-12-18T14:29:26Z",
   "articles": [
     {
       "id": "7d4d9ecdf3e6",
@@ -10,7 +10,7 @@
       "source_name": "The Verge - AI",
       "category": "tech",
       "published_at": "2026-12-18T13:00:03Z",
-      "fetched_at": "2026-12-18T13:40:35Z",
+      "fetched_at": "2026-12-18T14:28:49Z",
       "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.</p>\n<p class=\"wp-block-paragraph\">In a <a href=\"https://www.anthropic.com/conjectures\">blog post</a> published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses\">Read the full story at The Verge.</a></p>",
       "relevance_score": 3.0,
       "geo_boost": false,
@@ -24,7 +24,7 @@
       "source_name": "RCR Wireless News",
       "category": "telco",
       "published_at": "2026-12-18T12:28:09Z",
-      "fetched_at": "2026-12-18T13:40:35Z",
+      "fetched_at": "2026-12-18T14:28:49Z",
       "raw_content": "Telcos have embraced AI to cut costs and improve customer service, but are overlooking its potential to generate revenue. Tom Cox, CEO of Humara, argues that specialist sales microagents could&#8230;",
       "relevance_score": 4.0,
       "geo_boost": false,
@@ -38,7 +38,7 @@
       "source_name": "Ars Technica",
       "category": "tech",
       "published_at": "2026-12-18T12:00:01Z",
-      "fetched_at": "2026-12-18T13:40:35Z",
+      "fetched_at": "2026-12-18T14:28:49Z",
       "raw_content": "<p>Welcome to Edition 9.23 of the Rocket Report! We have very nearly reached the end of the year, and it has been a momentous one for launch. Artemis II successfully launched, SpaceX caught a Starship coming back from space, and so much more. Looking ahead to 2027, a lot of great things are coming, including potential debuts from Terran R, Nova Pathfinder, Neutron, and more. Given that the next two weeks of the Rocket Report's publishing schedule fall on holidays, we are going to stand down until January 7. Until then, be safe and have a wonderful holiday season!</p>\n<p>As always, we <a href=\"https://arstechnica.wufoo.com/forms/launch-stories/\">welcome reader submissions</a>, and if you don't want to miss an issue, please subscribe using the box below (the form will not appear on AMP-enabled versions of the site). Each report will include information on small-, medium-, and heavy-lift rockets as well as a quick look ahead at the next three launches on the calendar.</p>\n<figure class=\"ars-img-shortcode id-1314289 align-center\">\n    <div>\n                        <img alt=\"\" class=\"center full\" height=\"81\" src=\"https://cdn.arstechnica.net/wp-content/uploads/2018/05/smalll.png\" width=\"560\" />\n                  </div>\n      </figure>\n\n<p><strong>Callisto demonstrator slips to 2028</strong>. Europe still seems in no hurry to experiment with reusable launch. Callisto, a suborbital rocket demonstrator, is a joint initiative between JAXA, the French space agency CNES, and the German Aerospace Center (DLR) focused on developing the technologies needed to recover and reuse rocket stages. According to a presentation by Japanese officials, additional development work has affected the procurement and manufacture of components for the demonstrator, <a href=\"https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/\">European Spaceflight reports</a>.</p><p><a href=\"https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/#comments\">Comments</a></p>",
       "relevance_score": 5.0,
       "geo_boost": true,
