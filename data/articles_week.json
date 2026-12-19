@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-18T14:29:26Z",
+  "last_updated": "2026-12-19T12:58:39Z",
   "articles": [
+    {
+      "id": "24956d640872",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "title": "Trump busca afianzar normas laxas de metano para petr\u00f3leo y gas",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-19T12:15:32Z",
+      "fetched_at": "2026-12-19T12:58:33Z",
+      "raw_content": "<p class=\"wp-block-paragraph\">Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they\u2019d be good for business. Yet, at the federal level, no such rules have taken effect.</p>\n<p class=\"wp-block-paragraph\">Methane, an invisible gas, remains <a href=\"https://insideclimatenews.org/news/20102026/trump-administration-promises-new-methane-rules/\">effectively unregulated</a>, casually and routinely released by the ton from oilfield infrastructure even as the world <a href=\"https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/\">continues to barrel</a> past temperature records.</p>\n<p class=\"wp-block-paragraph\">The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards much less stringent than others put forth by the Biden administration.</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/#comments\">Comments</a></p>",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "El gobierno de Trump intenta establecer normas de metano menos estrictas que las propuestas por Biden, a pesar de la falta de regulaci\u00f3n federal durante una d\u00e9cada. Las compa\u00f1\u00edas petroleras reconocen la necesidad de reglas, pero la pol\u00edtica sigue siendo ineficaz, con emisiones continuas que contribuyen al calentamiento global.",
+      "selected": false
+    },
+    {
+      "id": "a6e5a764e5dc",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "OpenAI lanza Skydive, control por voz en Windows",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-18T23:04:08Z",
+      "fetched_at": "2026-12-19T12:58:33Z",
+      "raw_content": "<figure>\n\n<img alt=\"ChatGPT Skydive showing listening icon at top of screen\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, <a href=\"https://x.com/ChatGPT/status/2134029835479499198\">OpenAI announced today</a>. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.</p>\n<p class=\"wp-block-paragraph\">Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use\">touted its speed</a>. \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "OpenAI ha ampliado su funci\u00f3n Skydive, que permite controlar el ordenador mediante voz, a la aplicaci\u00f3n de escritorio ChatGPT para Windows. El modo, inicialmente exclusivo de planes Pro y Business Premium, estar\u00e1 disponible de forma gratuita durante una hora semanal para suscriptores de ChatGPT Plus y Business Standard hasta el 2 de enero.",
+      "selected": false
+    },
     {
       "id": "7d4d9ecdf3e6",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
