@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-19T12:58:39Z",
+  "last_updated": "2026-12-20T13:04:35Z",
   "articles": [
+    {
+      "id": "8eb530568dbe",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI declara haber resuelto el problema de Birch y Swinnerton-Dyer",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-20T11:59:15Z",
+      "fetched_at": "2026-12-20T13:04:30Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tOpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a <a href=\"https://www.theverge.com/ai-artificial-intelligence/1004933/ai-math-openai-breakthrough-solution\">growing series of groundbreaking AI achievements</a> that has rapidly upended the field and left mathematicians struggling to keep up.</p>\n<p class=\"wp-block-paragraph\">In a <a href=\"https://x.com/danintheory/status/2134458685774876774?s=20\">casually worded X post</a>, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its <a href=\"https://github.com/openai/math/blob/main/history.md#december-19-2026\">online repository of mathematics results</a>, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 5.0,
+      "geo_boost": false,
+      "summary": "OpenAI sostiene haber encontrado soluci\u00f3n al enigma matem\u00e1tico Birch y Swinnerton-Dyer, uno de los siete problemas del Premio Millennium. El anuncio, hecho por el cient\u00edfico Dan Roberts en X, se publica en el repositorio de resultados matem\u00e1ticos de la compa\u00f1\u00eda. Si se confirma, marcar\u00eda un hito en la aplicaci\u00f3n de IA a la investigaci\u00f3n avanzada.",
+      "selected": false
+    },
+    {
+      "id": "eea2e5520836",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "Denunciante de la FAA: la implantaci\u00f3n de IA confunde a controladores a\u00e9reos",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-19T20:43:28Z",
+      "fetched_at": "2026-12-20T13:04:30Z",
+      "raw_content": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "Un controlador de tr\u00e1fico a\u00e9reo de la FAA denuncia que la r\u00e1pida incorporaci\u00f3n del sistema SMART de IA ha generado confusi\u00f3n y frustraci\u00f3n entre sus colegas.",
+      "selected": false
+    },
     {
       "id": "24956d640872",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
