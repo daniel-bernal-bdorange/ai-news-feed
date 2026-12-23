@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-22T14:49:37Z",
+  "last_updated": "2026-12-23T14:40:51Z",
   "articles": [
+    {
+      "id": "b5724d4598ae",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "title": "Friend sube precio del pendiente de IA a 999 USD al mes",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-23T14:03:21Z",
+      "fetched_at": "2026-12-23T14:40:43Z",
+      "raw_content": "<figure>\n\n<img alt=\"A woman wearing the Friend AI pendant\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tWho can put a price on friendship? | Image: Friend\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered <a href=\"https://futurism.com/artificial-intelligence/million-dollar-ai-campaign-defaced\">11,000 ads all over the NYC subway</a> to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" <a href=\"https://x.com/AviSchiffmann/status/2135452843842863379\">according to founder Avi Schiffmann</a>, with the software and pendant hardware package now costing users $999 per month. Don't worry though - existing pendant owners get the first three months for free!</p>\n<p class=\"wp-block-paragraph\">That's a whopping $750 jump from its <a href=\"https://www.theverge.com/gadgets/973163/friend-re-launches-its-ai-pendant-with-a-speaker-that-talks-to-you-for-twice-the-price\">previous price of $249</a>, and it's worth noting that the pendant originally cost $129 (o \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Friend, startup que lanz\u00f3 un pendiente de IA, ha elevado su precio a 999 USD mensuales tras redise\u00f1arlo como experiencia premium. El paquete incluye hardware y software. Los usuarios actuales obtienen los primeros tres meses gratis. El salto de 249 USD a 999 USD refleja su posicionamiento de lujo.",
+      "selected": false
+    },
+    {
+      "id": "ad118dc142fc",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "title": "Gobierno de Trump utiliza BAAJA para desestimar demanda de la Naci\u00f3n Lummi sobre cementerio",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-23T12:00:55Z",
+      "fetched_at": "2026-12-23T14:40:43Z",
+      "raw_content": "<p>The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington.</p>\n<p>It\u2019s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites\u2014something tribes warned Congress would happen if the bill was passed. The subject was one of the biggest fights during the legislative process leading up to the bill\u2019s passage.</p>\n<p>\u201cThe United States made promises to the Lummi Nation by treaty, and those promises do not end when they become inconvenient,\u201d Lummi Nation Chairman Anthony Hillaire said in a statement. \u201cOur ancestors at ChelhTenem [Point Roberts in the Coast Salish language] are our relatives, and they deserve the same dignity any family would want for its loved ones. We have made concession after concession for other people\u2019s progress. Our ancestors will never be one of them.\u201d</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/#comments\">Comments</a></p>",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "El Departamento de Justicia invoca la Ley Bipartidista de Asequibilidad y Empleo para defenderse en la demanda de la Naci\u00f3n Lummi por la profanaci\u00f3n de cementerios ancestrales en Point Roberts, Washington. Es el primer caso en que el gobierno federal cita la ley para protegerse ante da\u00f1os a sitios sagrados ind\u00edgenas.",
+      "selected": false
+    },
     {
       "id": "fd11a2c64158",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
