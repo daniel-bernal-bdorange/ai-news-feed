@@ -1,8 +1,50 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-23T14:40:51Z",
+  "last_updated": "2026-12-24T14:40:58Z",
   "articles": [
+    {
+      "id": "82d3a79dd2bc",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Meta admite que sus IA pueden alejar tr\u00e1fico de los editores",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-24T13:08:03Z",
+      "fetched_at": "2026-12-24T14:40:49Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">An unredacted filing in the copyright lawsuit between <em>Entrepreneur</em> magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"</p>\n<p class=\"wp-block-paragraph\">A variety of Meta employees are quoted across <a href=\"https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/\">the filing</a>, which was <a href=\"https://bsky.app/profile/kint.bsky.social\">analyzed by Jason Kint.</a> One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"</p>\n<p class=\"wp-block-paragraph\"><em>Entrepreneur</em> alleges that Meta \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Meta ha revelado en una demanda de derechos de autor que sus modelos de IA se benefician del contenido de los editores sin compartir ingresos, y que podr\u00edan desviar tr\u00e1fico de sus sitios. Empleados reconocen que la IA desintermedia a los medios y que el valor para usuarios contrasta con el de los editores.",
+      "selected": false
+    },
+    {
+      "id": "771bc689e339",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "title": "We made some big predictions para 2026 in spaceflight. How did we",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-24T12:00:10Z",
+      "fetched_at": "2026-12-24T14:40:49Z",
+      "raw_content": "<p>There was plenty for space reporters to write about in 2026. For the first time in generations, humans traveled to the vicinity of the Moon. SpaceX successfully caught Starship returning from orbit, advancing rocketry to the cusp of full reusability.</p>\n<p>Two Chinese companies landed orbital-class rocket boosters, a feat only SpaceX and Blue Origin had accomplished before. Several important space science and exploration missions launched this year. NASA revamped its Artemis program, canceling an orbiting lunar space station and announcing plans for a Moon base near the lunar south pole.</p>\n<p>The weaponization of space was another storyline in 2026. There were setbacks, too. Blue Origin's New Glenn launch vehicle and United Launch Alliance's Vulcan rocket suffered failures. New rockets and missions we thought had a decent shot at launching in 2026 are still anchored to planet Earth.</p><p><a href=\"https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/#comments\">Comments</a></p>",
+      "relevance_score": 2.5,
+      "geo_boost": false,
+      "summary": "<p>There was plenty para space reporters to write about in 2026. para the first time in generations, humans traveled to the vicinity of the Moon. SpaceX successfully caught Starship returning from orbit, advancing rocketry to the cusp of full reusability.</p> <p>Two Chinese empresas landed orbital-class rocket boosters, a feat only SpaceX y Blue Origin had accomplished before. Several important space",
+      "selected": false
+    },
+    {
+      "id": "13d49fecf86b",
+      "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
+      "title": "Cuatro aprendizajes esenciales del sector de pruebas y medici\u00f3n en 2026",
+      "source_name": "RCR Wireless News",
+      "category": "telco",
+      "published_at": "2026-12-24T07:14:58Z",
+      "fetched_at": "2026-12-24T14:40:49Z",
+      "raw_content": "PART 2: The test and measurement sector has seen a very busy 2026, driven by developments across multiple industries\u2014most prominently, related to artificial intelligence, from semiconductor testing, to systems and&#8230;",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "El sector de pruebas y medici\u00f3n experiment\u00f3 un a\u00f1o intenso en 2026, impulsado por avances en IA, pruebas de semiconductores y sistemas integrados. La demanda creci\u00f3 en telecomunicaciones, automoci\u00f3n y manufactura avanzada, mientras las empresas adoptaron soluciones de automatizaci\u00f3n y an\u00e1lisis de datos para optimizar la calidad y la eficiencia operativa.",
+      "selected": false
+    },
     {
       "id": "b5724d4598ae",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
