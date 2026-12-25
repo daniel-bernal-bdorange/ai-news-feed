@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-24T14:40:58Z",
+  "last_updated": "2026-12-25T14:33:28Z",
   "articles": [
+    {
+      "id": "ffe6db58d84e",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "title": "Jensen Huang vuelve a liderar Nvidia: \u00bfmito del fundador?",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-25T12:00:00Z",
+      "fetched_at": "2026-12-25T14:33:20Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.</p>\n<p class=\"wp-block-paragraph\">Nvidia, founded in 1993, actually \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 5.0,
+      "geo_boost": false,
+      "summary": "El director ejecutivo de Nvidia, Jensen Huang, ha vuelto a la presidencia tras su renuncia, lo que sorprendi\u00f3 al consejo. Su regreso fue recibido con entusiasmo por los empleados, pero su testimonio ante el Congreso revel\u00f3 una visi\u00f3n distorsionada de la realidad, reforzando la idea de que sigue siendo un fundador atrapado en su propio mito.",
+      "selected": false
+    },
+    {
+      "id": "7d4a715e87ef",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "title": "La tecnolog\u00eda nos vuelve locos este a\u00f1o",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-24T16:01:28Z",
+      "fetched_at": "2026-12-25T14:33:20Z",
+      "raw_content": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "La industria tecnol\u00f3gica se vuelve cada vez m\u00e1s seria, con sus excentricidades menos divertidas, mientras la IA se vuelve m\u00e1s omnipresente fuera de l\u00ednea.",
+      "selected": false
+    },
     {
       "id": "82d3a79dd2bc",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
