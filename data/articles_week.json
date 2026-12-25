@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-25T14:33:28Z",
+  "last_updated": "2026-12-25T15:18:12Z",
   "articles": [
     {
       "id": "ffe6db58d84e",
@@ -10,7 +10,7 @@
       "source_name": "The Verge - AI",
       "category": "tech",
       "published_at": "2026-12-25T12:00:00Z",
-      "fetched_at": "2026-12-25T14:33:20Z",
+      "fetched_at": "2026-12-25T15:17:50Z",
       "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.</p>\n<p class=\"wp-block-paragraph\">Nvidia, founded in 1993, actually \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\">Read the full story at The Verge.</a></p>",
       "relevance_score": 5.0,
       "geo_boost": false,
@@ -24,7 +24,7 @@
       "source_name": "TechCrunch - AI",
       "category": "tech",
       "published_at": "2026-12-24T16:01:28Z",
-      "fetched_at": "2026-12-25T14:33:20Z",
+      "fetched_at": "2026-12-25T15:17:50Z",
       "raw_content": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "relevance_score": 3.0,
       "geo_boost": false,
@@ -40,7 +40,7 @@
       "published_at": "2026-12-24T13:08:03Z",
       "fetched_at": "2026-12-24T14:40:49Z",
       "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">An unredacted filing in the copyright lawsuit between <em>Entrepreneur</em> magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"</p>\n<p class=\"wp-block-paragraph\">A variety of Meta employees are quoted across <a href=\"https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/\">the filing</a>, which was <a href=\"https://bsky.app/profile/kint.bsky.social\">analyzed by Jason Kint.</a> One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"</p>\n<p class=\"wp-block-paragraph\"><em>Entrepreneur</em> alleges that Meta \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\">Read the full story at The Verge.</a></p>",
-      "relevance_score": 3.0,
+      "relevance_score": 5.0,
       "geo_boost": false,
       "summary": "Meta ha revelado en una demanda de derechos de autor que sus modelos de IA se benefician del contenido de los editores sin compartir ingresos, y que podr\u00edan desviar tr\u00e1fico de sus sitios. Empleados reconocen que la IA desintermedia a los medios y que el valor para usuarios contrasta con el de los editores.",
       "selected": false
