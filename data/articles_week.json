@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-25T15:18:12Z",
+  "last_updated": "2026-12-26T13:58:51Z",
   "articles": [
+    {
+      "id": "ed5aaa499ef2",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "title": "Google Gemini libera sus gemas de IA como habilidades gratuitas",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-26T10:30:00Z",
+      "fetched_at": "2026-12-26T13:58:45Z",
+      "raw_content": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "Google Gemini ha lanzado sus gemas de IA como habilidades accesibles sin coste, permitiendo a usuarios mejorar interacciones con IA incluso sin suscripci\u00f3n paga.",
+      "selected": false
+    },
+    {
+      "id": "fb66b7d2b18a",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "2026, el a\u00f1o del abandono gradual de la IA",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-25T23:25:29Z",
+      "fetched_at": "2026-12-26T13:58:45Z",
+      "raw_content": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Los investigadores de IA est\u00e1n abandonando proyectos gradualmente por temores de que el desarrollo supere la seguridad, impulsando una creciente demanda de regulaci\u00f3n que podr\u00eda reconfigurar la carrera hacia la superinteligencia a partir de 2027.",
+      "selected": false
+    },
     {
       "id": "ffe6db58d84e",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
