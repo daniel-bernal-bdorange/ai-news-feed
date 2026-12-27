@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-26T13:58:51Z",
+  "last_updated": "2026-12-27T14:15:52Z",
   "articles": [
+    {
+      "id": "335d4ce30b65",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "title": "Es oficial: ahora soy un profesional de widgets",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-27T10:30:00Z",
+      "fetched_at": "2026-12-27T14:15:44Z",
+      "raw_content": "After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El autor emple\u00f3 Claude de Anthropic para crear widgets personalizados, transformando su smartphone en un espacio propio en lugar de una simple colecci\u00f3n de aplicaciones.",
+      "selected": false
+    },
+    {
+      "id": "0f9f14b037ed",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Hackeos de criptomonedas coreanos impulsados por IA y ingenier\u00eda social",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-26T21:30:32Z",
+      "fetched_at": "2026-12-27T14:15:44Z",
+      "raw_content": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "relevance_score": 4.0,
+      "geo_boost": false,
+      "summary": "Antes de un ciberataque de 6,3 miles de millones de d\u00f3lares que oblig\u00f3 a Binance a suspender retiros, se descubri\u00f3 que hackers norcoreanos hab\u00edan comprometido las computadoras de al menos cinco empleados de la plataforma, empleando inteligencia artificial y t\u00e9cnicas de ingenier\u00eda social.",
+      "selected": false
+    },
     {
       "id": "ed5aaa499ef2",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
