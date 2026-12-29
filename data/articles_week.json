@@ -1,8 +1,50 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "last_updated": "2026-12-28T17:32:09Z",
+  "last_updated": "2026-12-29T15:39:12Z",
   "articles": [
+    {
+      "id": "b693adb911cd",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "title": "La suite de oficina de Claude avanza hacia la slopificaci\u00f3n laboral",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-29T13:00:00Z",
+      "fetched_at": "2026-12-29T15:39:04Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tPrompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">Claude's version of Google Docs makes perfect sense. </p>\n<p class=\"wp-block-paragraph\">If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace.</p>\n<p class=\"wp-block-paragraph\">The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter \u2026</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Claude ha lanzado una suite de oficina que integra documentos, hojas de c\u00e1lculo y presentaciones dentro de su chatbot. La propuesta facilita la creaci\u00f3n y colaboraci\u00f3n sin salir de la conversaci\u00f3n, pero el autor advierte que esta integraci\u00f3n puede propiciar la 'slopificaci\u00f3n' del entorno laboral, es decir, un aumento del desorden y la falta de disciplina en el trabajo.",
+      "selected": false
+    },
+    {
+      "id": "8203f09ef956",
+      "url": "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026",
+      "title": "Los 10 hitos digitales m\u00e1s relevantes de 2026",
+      "source_name": "RCR Wireless News",
+      "category": "telco",
+      "published_at": "2026-12-29T12:00:00Z",
+      "fetched_at": "2026-12-29T15:39:04Z",
+      "raw_content": "In this special year-end episode, Carrie Charles revisits ten standout moments from 2026, featuring digital infrastructure leaders Dan Leaf of GUGLI, Jeff Up...",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Carrie Charles repasa los diez momentos m\u00e1s significativos del a\u00f1o 2026 en infraestructura digital, destacando a l\u00edderes como Dan Leaf de GUGLI y Jeff Up, entre otros, y analizando su impacto en la evoluci\u00f3n tecnol\u00f3gica y la conectividad global.",
+      "selected": false
+    },
+    {
+      "id": "9a86e45136ca",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Prep\u00e1rate para la IA en tu cerebro",
+      "source_name": "Wired - AI & Tech",
+      "category": "tech",
+      "published_at": "2026-12-29T11:00:00Z",
+      "fetched_at": "2026-12-29T15:39:04Z",
+      "raw_content": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Los entusiastas de la IA han discutido durante a\u00f1os la fusi\u00f3n de la inteligencia humana y artificial. Ahora buscan lograrlo mediante interfaces cerebro-computadora (BCI), combinando la cognici\u00f3n humana con algoritmos de IA para potenciar la interacci\u00f3n y la capacidad cognitiva.",
+      "selected": false
+    },
     {
       "id": "5a5a3ce35c17",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
