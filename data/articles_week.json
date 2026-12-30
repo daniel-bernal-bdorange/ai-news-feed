@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "last_updated": "2026-12-29T15:39:12Z",
+  "last_updated": "2026-12-30T14:54:32Z",
   "articles": [
+    {
+      "id": "8fc32d896660",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "El FBI investiga la filtraci\u00f3n de c\u00f3digo de los modelos Gemini de Google",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2026-12-30T14:28:47Z",
+      "fetched_at": "2026-12-30T14:54:26Z",
+      "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">The FBI is reportedly investigating the <a href=\"https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment\">cyberattack against Google</a> that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the <a href=\"https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1\"><em>Financial Times</em></a> reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.</p>\n<p class=\"wp-block-paragraph\">In the absence of detailed information on what was stolen, <a href=\"https://x.com/kimmonismus/status/2137939642603180334?2A=TN_BmhBpQCHLlWXbO2I&amp;s=20\">speculation has spread on X</a> and <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/\">Reddit</a> that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would  \u2026</p>\n<p><a href=\"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El FBI est\u00e1 investigando un ciberataque que permiti\u00f3 a hackers robar c\u00f3digo de los modelos Gemini 4 Hydrogen y Carbon de Google. La compa\u00f1\u00eda coopera con la agencia, aunque no se confirma la magnitud de la p\u00e9rdida. La noticia genera especulaciones sobre la posible sustracci\u00f3n de pesos de los modelos, lo que podr\u00eda afectar la competitividad de la IA.",
+      "selected": false
+    },
+    {
+      "id": "43df610a2608",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "title": "Clientes sufren los contratiempos de las empresas de gadgets inteligentes en 2026",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2026-12-30T13:00:27Z",
+      "fetched_at": "2026-12-30T14:54:26Z",
+      "raw_content": "<p>Smart device owners have never had it easy. As early adopters of newly connected devices, they sometimes feel like a testing ground, forced to navigate<a href=\"https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks\"> cybersecurity risks</a>, software bugs, inconsistent support, and high prices. In 2026, some of the missteps smart gadget companies made remind us that people can't\u2014and shouldn't\u2014have to navigate these obstacles alone.</p>\n<p>Part of the challenge is that devices like connected refrigerators and glasses are still nascent compared to some other consumer technologies. Vendors are continuously figuring out how to sustain these products and their businesses. Facing industry-wide hurdles, like managing and scaling infrastructure, keeping proprietary software up to date, and generating revenue, some of these companies forced customers to bear the brunt of their own growing pains.</p>\n<h2>Smart devices making a mess of mealtime</h2>\n<p>Sometimes software updates bring <a href=\"https://arstechnica.com/gadgets/2025/02/when-software-updates-actually-improve-instead-of-ruin-our-favorite-devices/\">smart gadget owners exciting new features or improve functionality.</a> It\u2019s understandable that updates can, on occasion, introduce bugs or flaws. These are certainly forgivable when the manufacturer addresses them promptly and effectively, with a clear explanation for customers. But when an update bricks devices, we\u2019re left wondering if choosing a dumb version would be wiser.</p><p><a href=\"https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/#comments\">Comments</a></p>",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Los propietarios de dispositivos inteligentes siguen enfrentando riesgos de ciberseguridad, errores de software, soporte inconsistente y precios elevados. En 2026, las empresas de gadgets a\u00fan est\u00e1n afinando su infraestructura y actualizaciones, lo que obliga a los usuarios a soportar los contratiempos de la evoluci\u00f3n del sector.",
+      "selected": false
+    },
     {
       "id": "b693adb911cd",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
