@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "last_updated": "2026-12-31T15:06:07Z",
+  "last_updated": "2027-01-01T15:38:47Z",
   "articles": [
+    {
+      "id": "739a2bee4202",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Nuevas leyes tecnol\u00f3gicas de 2027: regulan IA y redes sociales",
+      "source_name": "The Verge - AI",
+      "category": "tech",
+      "published_at": "2027-01-01T13:00:00Z",
+      "fetched_at": "2027-01-01T15:38:40Z",
+      "raw_content": "<figure>\n\n<img alt=\"Digital photo collage of a statue of justice with too many arms.\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects.</p>\n<h2 class=\"wp-block-heading\">Ca \u2026</h2>\n<p><a href=\"https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\">Read the full story at The Verge.</a></p>",
+      "relevance_score": 5.0,
+      "geo_boost": false,
+      "summary": "Las nuevas leyes de 2027 en EE. UU. restringen el uso de IA y redes sociales para proteger la salud mental, limitar deepfakes y controlar el consumo energ\u00e9tico. Proh\u00edben feeds algor\u00edtmicos para menores, exigen transparencia a las empresas de modelos de IA de frontera y regulan la interacci\u00f3n de chatbots con ni\u00f1os. Las normas entran en vigor a partir de",
+      "selected": false
+    },
+    {
+      "id": "3e567ddae446",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title": "La IA genera nuevas ideas matem\u00e1ticas que sorprenden a expertos",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2026-12-31T19:27:58Z",
+      "fetched_at": "2027-01-01T15:38:40Z",
+      "raw_content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "Investigadores se\u00f1alan que la inteligencia artificial ya est\u00e1 creando conceptos matem\u00e1ticos in\u00e9ditos, generando resultados que incluso desconciertan a especialistas. El fen\u00f3meno, que surge de algoritmos de aprendizaje profundo, plantea interrogantes sobre la creatividad computacional y su impacto en la investigaci\u00f3n cient\u00edfica.",
+      "selected": false
+    },
     {
       "id": "697064f7e36e",
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
