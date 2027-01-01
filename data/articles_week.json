@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "last_updated": "2027-01-01T15:38:47Z",
+  "last_updated": "2027-01-01T16:11:31Z",
   "articles": [
     {
       "id": "739a2bee4202",
@@ -10,7 +10,7 @@
       "source_name": "The Verge - AI",
       "category": "tech",
       "published_at": "2027-01-01T13:00:00Z",
-      "fetched_at": "2027-01-01T15:38:40Z",
+      "fetched_at": "2027-01-01T16:10:57Z",
       "raw_content": "<figure>\n\n<img alt=\"Digital photo collage of a statue of justice with too many arms.\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects.</p>\n<h2 class=\"wp-block-heading\">Ca \u2026</h2>\n<p><a href=\"https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\">Read the full story at The Verge.</a></p>",
       "relevance_score": 5.0,
       "geo_boost": false,
@@ -24,7 +24,7 @@
       "source_name": "TechCrunch - AI",
       "category": "tech",
       "published_at": "2026-12-31T19:27:58Z",
-      "fetched_at": "2027-01-01T15:38:40Z",
+      "fetched_at": "2027-01-01T16:10:57Z",
       "raw_content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "relevance_score": 3.0,
       "geo_boost": false,
@@ -68,7 +68,7 @@
       "published_at": "2026-12-30T14:28:47Z",
       "fetched_at": "2026-12-30T14:54:26Z",
       "raw_content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">The FBI is reportedly investigating the <a href=\"https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment\">cyberattack against Google</a> that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the <a href=\"https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1\"><em>Financial Times</em></a> reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.</p>\n<p class=\"wp-block-paragraph\">In the absence of detailed information on what was stolen, <a href=\"https://x.com/kimmonismus/status/2137939642603180334?2A=TN_BmhBpQCHLlWXbO2I&amp;s=20\">speculation has spread on X</a> and <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/\">Reddit</a> that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would  \u2026</p>\n<p><a href=\"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\">Read the full story at The Verge.</a></p>",
-      "relevance_score": 3.0,
+      "relevance_score": 4.0,
       "geo_boost": false,
       "summary": "El FBI est\u00e1 investigando un ciberataque que permiti\u00f3 a hackers robar c\u00f3digo de los modelos Gemini 4 Hydrogen y Carbon de Google. La compa\u00f1\u00eda coopera con la agencia, aunque no se confirma la magnitud de la p\u00e9rdida. La noticia genera especulaciones sobre la posible sustracci\u00f3n de pesos de los modelos, lo que podr\u00eda afectar la competitividad de la IA.",
       "selected": false
@@ -110,7 +110,7 @@
       "published_at": "2026-12-29T12:00:00Z",
       "fetched_at": "2026-12-29T15:39:04Z",
       "raw_content": "In this special year-end episode, Carrie Charles revisits ten standout moments from 2026, featuring digital infrastructure leaders Dan Leaf of GUGLI, Jeff Up...",
-      "relevance_score": 3.0,
+      "relevance_score": 5.0,
       "geo_boost": false,
       "summary": "Carrie Charles repasa los diez momentos m\u00e1s significativos del a\u00f1o 2026 en infraestructura digital, destacando a l\u00edderes como Dan Leaf de GUGLI y Jeff Up, entre otros, y analizando su impacto en la evoluci\u00f3n tecnol\u00f3gica y la conectividad global.",
       "selected": false
@@ -152,7 +152,7 @@
       "published_at": "2026-12-27T19:32:22Z",
       "fetched_at": "2026-12-28T17:32:02Z",
       "raw_content": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "relevance_score": 3.0,
+      "relevance_score": 5.0,
       "geo_boost": false,
       "summary": "Google ha anunciado que a\u00f1adir\u00e1 controles a su modelo Gemini para impedir que su uso comprometa la criptograf\u00eda. La compa\u00f1\u00eda subraya que limitar ciertas capacidades de IA es una medida de seguridad necesaria, aunque puede generar controversia en el sector tecnol\u00f3gico.",
       "selected": false
