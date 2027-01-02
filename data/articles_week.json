@@ -1,8 +1,36 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "last_updated": "2027-01-01T16:11:31Z",
+  "last_updated": "2027-01-02T14:17:00Z",
   "articles": [
+    {
+      "id": "e6b9c48d9144",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "title": "Recupera el control de tu feed sin abandonar las redes sociales",
+      "source_name": "TechCrunch - AI",
+      "category": "tech",
+      "published_at": "2027-01-01T18:00:00Z",
+      "fetched_at": "2027-01-02T14:16:53Z",
+      "raw_content": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "relevance_score": 3.0,
+      "geo_boost": false,
+      "summary": "El art\u00edculo explica c\u00f3mo, sin abandonar las redes sociales, puedes recuperar el control de tu feed. Se presentan estrategias para filtrar contenido, gestionar notificaciones y personalizar algoritmos, con el objetivo de mejorar la experiencia y reducir la sobrecarga informativa.",
+      "selected": false
+    },
+    {
+      "id": "4f8e4f7bf4bd",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "title": "Bacterias alteran los relojes circadianos celulares",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "published_at": "2027-01-01T17:01:02Z",
+      "fetched_at": "2027-01-02T14:16:53Z",
+      "raw_content": "<p>In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock. These cellular clocks stay matched to the outside world by taking cues from things like light, temperature, and mealtimes.</p>\n<p>Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found bacteria can also set those cellular clocks. In lab dishes, exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours, even when the bacteria were dead. Human cells, plants, and algae also responded, though less dramatically. The team suggests that microbes, which live inside us and nearly everywhere around us, may be another timekeeping signal that has gone largely unrecognized.</p>\n<h2>A cellular clock</h2>\n<p>The body\u2019s master clock sits in the brain, where it receives information about light from the eyes. It coordinates countless smaller clocks in the liver, lungs, skin, and other tissues. All of these clocks run on a feedback loop. One pair of proteins switches on the genes for two others, called PER and CRY. As PER and CRY build up, they shut down the pair that started the process, which stops their own production. As these proteins gradually break down, the block lifts, and the cycle starts over, roughly once a day.</p><p><a href=\"https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/#comments\">Comments</a></p>",
+      "relevance_score": 2.0,
+      "geo_boost": false,
+      "summary": "Investigadores de la Universidad de Edimburgo y UC Santa Cruz descubrieron que los restos bacterianos pueden desplazar los relojes circadianos celulares hasta 12 horas en c\u00e9lulas de rat\u00f3n, y tambi\u00e9n afectan a c\u00e9lulas humanas, plantas y algas. Incluso bacterias muertas son efectivas. Sugieren que los microbios son una se\u00f1al de tiempo subestimada.",
+      "selected": false
+    },
     {
       "id": "739a2bee4202",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
